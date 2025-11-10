@@ -169,7 +169,7 @@
     "linkToDataset": "Verlinken auf einen Datensatz",
     "linkToDatasetTitle": "Verlinken eines Datensatzes mit dem aktuellen Metadatensatz",
     "linkToFeatureCatalog": "Verlinken auf einen Objektarten-Katalog",
-    "linkToFeatureCatalogTitle": "Verbinden eines Objektearten-Katalogs mit dem aktuellen Metadatensatz",
+    "linkToFeatureCatalogTitle": "Verbinden eines Objektarten-Katalogs mit dem aktuellen Metadatensatz",
     "linkToParent": "Mit Elterndatensatz verlinken",
     "linkToParentTitle": "Verbinde einen Eltern-Metadatensatz mit dem aktuellen Metadatensatz",
     "linkToService": "Mit einem Service verlinken",
